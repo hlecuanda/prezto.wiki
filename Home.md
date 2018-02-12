@@ -1,1 +1,1 @@
-Welcome to the prezto wiki!
+Some drafts and articles about prezto, in case someone finds them useful
